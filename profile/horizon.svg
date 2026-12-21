@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<title>Aditya Raj Singh • Full-stack development and computer vision</title>
+<defs>
+<radialGradient id="sky" cx="82%" cy="55%" r="65%"><stop stop-color="#874341"/><stop offset=".4" stop-color="#25314e"/><stop offset="1" stop-color="#0c1426"/></radialGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf95"/><stop offset="1" stop-color="#ff6744"/></linearGradient>
+</defs>
+<rect width="1080" height="300" rx="18" fill="url(#sky)"/>
+<g fill="#ffe5c0"><circle cx="560" cy="12" r="1.4"/><circle cx="757" cy="25" r="0.7"/><circle cx="954" cy="64" r="0.7"/><circle cx="641" cy="129" r="0.7"/><circle cx="838" cy="79" r="1.4"/><circle cx="1035" cy="55" r="0.7"/><circle cx="722" cy="57" r="0.7"/><circle cx="919" cy="85" r="0.7"/><circle cx="606" cy="139" r="1.4"/><circle cx="803" cy="78" r="0.7"/><circle cx="1000" cy="43" r="0.7"/><circle cx="687" cy="34" r="0.7"/><circle cx="884" cy="51" r="1.4"/><circle cx="571" cy="94" r="0.7"/><circle cx="768" cy="22" r="0.7"/><circle cx="965" cy="117" r="0.7"/><circle cx="652" cy="97" r="1.4"/><circle cx="849" cy="103" r="0.7"/><circle cx="1046" cy="135" r="0.7"/><circle cx="733" cy="52" r="0.7"/><circle cx="930" cy="136" r="1.4"/><circle cx="617" cy="105" r="0.7"/><circle cx="814" cy="100" r="0.7"/><circle cx="1011" cy="121" r="0.7"/><circle cx="698" cy="27" r="1.4"/><circle cx="895" cy="100" r="0.7"/><circle cx="582" cy="58" r="0.7"/><circle cx="779" cy="42" r="0.7"/><circle cx="976" cy="52" r="1.4"/><circle cx="663" cy="88" r="0.7"/><circle cx="860" cy="150" r="0.7"/><circle cx="1057" cy="97" r="0.7"/><circle cx="744" cy="70" r="1.4"/><circle cx="941" cy="69" r="0.7"/><circle cx="628" cy="94" r="0.7"/><circle cx="825" cy="145" r="0.7"/><circle cx="1022" cy="81" r="1.4"/><circle cx="709" cy="43" r="0.7"/><circle cx="906" cy="31" r="0.7"/><circle cx="593" cy="45" r="0.7"/><circle cx="790" cy="85" r="1.4"/><circle cx="987" cy="151" r="0.7"/><circle cx="674" cy="102" r="0.7"/><circle cx="871" cy="79" r="0.7"/><circle cx="1068" cy="82" r="1.4"/><circle cx="755" cy="111" r="0.7"/><circle cx="952" cy="25" r="0.7"/><circle cx="639" cy="106" r="0.7"/><circle cx="836" cy="72" r="1.4"/><circle cx="1033" cy="64" r="0.7"/><circle cx="720" cy="82" r="0.7"/><circle cx="917" cy="126" r="0.7"/></g>
+<circle cx="866" cy="143" r="91" fill="url(#sun)"/>
+<circle cx="866" cy="143" r="112" stroke="#ffce9c" stroke-opacity=".35" fill="none"/>
+<path fill="#462e43" d="M542 300L696 175 735 189 792 142 862 189 951 117 1000 140 1080 90V280Q1080 300 1060 300Z"/>
+<g fill="none" stroke-linejoin="round"><path stroke="#ff9871" opacity="1.00" fill="#0c1426" d="M435 301 Q590 268 675 194 T825 199 T987 169 L1080 137 V315 H435Z"/>
+<path stroke="#ff9871" opacity="0.96" fill="#0c1426" d="M450 301 Q590 274 675 204 T825 206 T987 177 L1080 147 V315 H435Z"/>
+<path stroke="#ff9871" opacity="0.92" fill="#0c1426" d="M465 301 Q590 280 675 214 T825 213 T987 185 L1080 157 V315 H435Z"/>
+<path stroke="#ff9871" opacity="0.88" fill="#0c1426" d="M480 301 Q590 286 675 224 T825 220 T987 193 L1080 167 V315 H435Z"/>
+<path stroke="#ff9871" opacity="0.84" fill="#0c1426" d="M495 301 Q590 292 675 234 T825 227 T987 201 L1080 177 V315 H435Z"/>
+<path stroke="#ff9871" opacity="0.80" fill="#0c1426" d="M510 301 Q590 298 675 244 T825 234 T987 209 L1080 187 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.76" fill="#0c1426" d="M525 301 Q590 304 675 254 T825 241 T987 217 L1080 197 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.72" fill="#0c1426" d="M540 301 Q590 310 675 264 T825 248 T987 225 L1080 207 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.68" fill="#0c1426" d="M555 301 Q590 316 675 274 T825 255 T987 233 L1080 217 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.64" fill="#0c1426" d="M570 301 Q590 322 675 284 T825 262 T987 241 L1080 227 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.60" fill="#0c1426" d="M585 301 Q590 328 675 294 T825 269 T987 249 L1080 237 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.56" fill="#0c1426" d="M600 301 Q590 334 675 304 T825 276 T987 257 L1080 247 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.52" fill="#0c1426" d="M615 301 Q590 340 675 314 T825 283 T987 265 L1080 257 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.48" fill="#0c1426" d="M630 301 Q590 346 675 324 T825 290 T987 273 L1080 267 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.44" fill="#0c1426" d="M645 301 Q590 352 675 334 T825 297 T987 281 L1080 277 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.40" fill="#0c1426" d="M660 301 Q590 358 675 344 T825 304 T987 289 L1080 287 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.36" fill="#0c1426" d="M675 301 Q590 364 675 354 T825 311 T987 297 L1080 297 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.32" fill="#0c1426" d="M690 301 Q590 370 675 364 T825 318 T987 305 L1080 307 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.28" fill="#0c1426" d="M705 301 Q590 376 675 374 T825 325 T987 313 L1080 317 V315 H435Z"/>
+<path stroke="#62cbd4" opacity="0.24" fill="#0c1426" d="M720 301 Q590 382 675 384 T825 332 T987 321 L1080 327 V315 H435Z"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="54" y="78" font-family="monospace" font-size="19" letter-spacing="3" fill="#ffb47c">&lt;/&gt;  LENGND123</text>
+<text x="50" y="156" font-size="62" font-weight="bold" letter-spacing="-3" fill="#faf8ee">Aditya Raj Singh</text>
+<text x="54" y="210" font-size="26" fill="#b6dcf1">Full-stack development + computer vision</text>
+</g></svg>
