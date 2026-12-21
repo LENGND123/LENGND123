@@ -1,147 +1,33 @@
-<div align="center">                 
-           
-<p><sub>WOW PROFILE · LENGND123 · LIVE</sub></p>  
+<img width="100%" src="profile/horizon.svg" alt="Aditya Raj Singh • Full-stack development and computer vision" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/hero-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/hero-light-smooth.gif" />
-  <img src="profile/hero-dark-smooth.gif" width="100%" alt="Aditya Raj Singh portrait and name" />
-</picture>
-
-<p><strong>Full-stack and AI/ML developer</strong> · Ajmer, Rajasthan</p>
-<p>Building useful things and sharing the work in public.</p>
-<p><a href="https://github.com/LENGND123">GitHub</a></p>
-</div>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Identity, with signal</h2>
-
-<table width="100%">
-<tr>
-<td width="62%" valign="top">
-<p>Building useful things and sharing the work in public.</p>
-<p><strong>Focus:</strong> <code>HTML</code> · <code>TypeScript</code> · <code>JavaScript</code></p>
-<p><sub>Full-stack apps, small ML tools, and work shared in public.</sub></p>
-</td>
-<td width="38%" valign="top">
-<p><code>LIVE SIGNAL</code></p>
-<p><strong>39</strong> repos<br /><strong>4</strong> stars<br /><strong>2,005</strong> contributions<br /><strong>12</strong> followers</p>
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>What moves the work</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/highlights-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/highlights-light-smooth.gif" />
-  <img src="profile/highlights-dark-smooth.gif" width="100%" alt="Current focus" />
-</picture>
-
-<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The tools behind the signal</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/stack-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/stack-light-smooth.gif" />
-  <img src="profile/stack-dark-smooth.gif" width="100%" alt="Technology stack" />
-</picture>
-
-<p align="center"><sub>HTML · TypeScript · JavaScript · CSS · Python · chosen for the work, not the trend</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Built, shipped, shared</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/projects-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/projects-light-smooth.gif" />
-  <img src="profile/projects-dark-smooth.gif" width="100%" alt="Featured projects" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/timeline-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/timeline-light-smooth.gif" />
-  <img src="profile/timeline-dark-smooth.gif" width="100%" alt="Project timeline" />
-</picture>
-
-<table width="100%">
-<tr>
-<td width="25%" valign="top">
-<p><strong><a href="https://github.com/LENGND123/steering-wheel">steering-wheel</a></strong></p>
-<p>Virtual steering wheel with OpenCV and MediaPipe.</p>
-<p><sub>Python · ★ 3</sub></p>
-</td>
-<td width="25%" valign="top">
-<p><strong><a href="https://github.com/LENGND123/ai-interview-prep">ai-interview-prep</a></strong></p>
-<p>MERN interview practice with Gemini scoring.</p>
-<p><sub>JavaScript · ★ 0</sub></p>
-</td>
-<td width="25%" valign="top">
-<p><strong><a href="https://github.com/LENGND123/school-aqi-alert">school-aqi-alert</a></strong></p>
-<p>Morning air-quality alerts for schools, on AWS.</p>
-<p><sub>Python · ★ 0</sub></p>
-</td>
-<td width="25%" valign="top">
-<p><strong><a href="https://github.com/LENGND123/portfolio">portfolio</a></strong></p>
-<p>Desk-style portfolio with pinned projects.</p>
-<p><sub>HTML · ★ 0</sub></p>
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Momentum, made visible</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/stats-light-smooth.gif" />
-  <img src="profile/stats-dark-smooth.gif" width="100%" alt="GitHub stats" />
-</picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The trail behind the work</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/heatmap-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/heatmap-light-smooth.gif" />
-  <img src="profile/heatmap-dark-smooth.gif" width="100%" alt="Contribution activity" />
-</picture>
-
-<p align="center"><sub>3 day current streak · 86 active days</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<div align="center">
-
-<p><sub>KEEP THE SIGNAL MOVING</sub></p>
-
-<h2>Make something worth noticing</h2>
-
-<p>I like working with people who care about craft, context, and shipping the useful version.</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/social-dark-smooth.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/social-light-smooth.gif" />
-  <img src="profile/social-dark-smooth.gif" width="100%" alt="Contact links" />
-</picture>
-
-<p>
-  <a href="https://github.com/LENGND123">GitHub</a>
-  ·
-  <a href="https://www.linkedin.com/in/aditya-raj-singh">LinkedIn</a>
-  ·
-  <a href="https://lengnd123.github.io/portfolio">Portfolio</a>
+<p align="center">
+  <a href="https://lengnd123.github.io/portfolio/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/adityarajsingh7/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/LENGND123?tab=overview#js-contribution-activity">Contribution activity</a>
 </p>
 
-<p><sub>Aditya Raj Singh · Wow Profile generated with <a href="https://www.gitskins.com/templates/wow">GitSkins</a></sub></p>
+I'm a computer science student from Ajmer, India. I build web apps and experiment with computer vision. One of my favorite projects turns a webcam into a steering wheel.
 
-</div>
+<p align="center">
+  <a href="https://github.com/LENGND123?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FLENGND123&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;labelColor=18243b&amp;color=77dfd5" /></a>
+  <a href="https://github.com/LENGND123?tab=repositories&amp;sort=stargazers"><img alt="Stars received" src="https://img.shields.io/github/stars/LENGND123?label=Stars%20received&amp;style=flat-square&amp;labelColor=18243b&amp;color=ffbf82" /></a>
+  <a href="https://github.com/LENGND123?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/LENGND123?label=Followers&amp;style=flat-square&amp;labelColor=18243b&amp;color=9acaff" /></a>
+</p>
+
+## Selected projects
+
+| Project | What you can do |
+| --- | --- |
+| [**GestureOS**](https://github.com/LENGND123/GestureOS) | Steer a driving game with hand movements captured by a webcam. Python, OpenCV and MediaPipe track your hands in real time. |
+| [**School AQI Alert**](https://github.com/LENGND123/school-aqi-alert) | Check the air quality forecast for school hours and get an early morning text when outdoor activities may need to change. |
+| [**PatternForge**](https://github.com/LENGND123/patternforge) | Try a coding problem before seeing its algorithm pattern, then revisit it with spaced repetition. [Try the trainer ↗](https://patternforge-gilt.vercel.app) |
+| [**Worldfolio**](https://github.com/LENGND123/portfolio) | Drive between project boards with WASD or the arrow keys. Park and press Enter to open a project. [Take a drive ↗](https://lengnd123.github.io/portfolio/) |
+
+## Languages and tools
+
+![Python](https://img.shields.io/badge/Python-18243b?style=flat-square&logo=python&logoColor=ffbf82)
+![OpenCV](https://img.shields.io/badge/OpenCV-18243b?style=flat-square&logo=opencv&logoColor=77dfd5)
+![TypeScript](https://img.shields.io/badge/TypeScript-18243b?style=flat-square&logo=typescript&logoColor=9acaff)
+![React](https://img.shields.io/badge/React-18243b?style=flat-square&logo=react&logoColor=ffbf82)
+![Node.js](https://img.shields.io/badge/Node.js-18243b?style=flat-square&logo=nodedotjs&logoColor=77dfd5)
+![MongoDB](https://img.shields.io/badge/MongoDB-18243b?style=flat-square&logo=mongodb&logoColor=9acaff)
