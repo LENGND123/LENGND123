@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210" role="img" aria-label="Animated project selection console">
+<defs><linearGradient id="g"><stop stop-color="#102640"/><stop offset="1" stop-color="#201936"/></linearGradient><clipPath id="clip"><rect x="0" y="0" width="1100" height="210" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1100" height="210" fill="url(#g)"/><path d="M0 1h1100M0 209h1100" stroke="#4fbcc7" opacity=".5"/>
+<g font-family="DejaVu Sans Mono,monospace"><text x="34" y="38" fill="#66dbdb" font-size="15">ADITYA.EXE / PROJECT SELECT</text>
+<text x="35" y="90" fill="#ffb18e" font-size="23">01  GESTURE OS</text><text x="570" y="90" fill="#ffb18e" font-size="23">02  SCHOOL AQI ALERT</text>
+<text x="35" y="142" fill="#a9e6ea" font-size="23">03  PATTERNFORGE</text><text x="570" y="142" fill="#a9e6ea" font-size="23">04  WORLDFOLIO</text>
+<text x="35" y="185" fill="#90a8bf" font-size="13">Choose a project below to enter its repository.</text></g>
+<rect x="13" y="55" width="1075" height="53" rx="8" fill="none" stroke="#ffb18e" stroke-width="2" opacity=".9"><animate attributeName="y" values="55;55;107;107;55" keyTimes="0;.23;.5;.8;1" dur="9s" repeatCount="indefinite"/><animate attributeName="x" values="13;13;13;13;13" dur="9s" repeatCount="indefinite"/></rect>
+<circle cx="1058" cy="34" r="5" fill="#67ddd8"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></circle></g></svg>
