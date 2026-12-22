@@ -4,7 +4,7 @@
 
 <br/>
 
-**Computer science student · Full-stack projects · Computer vision**
+**An interactive universe of web apps, AI experiments, and ideas in motion.**
 
 I build interactive products and practical tools, from hand-tracked controls to apps that help people make decisions.
 
@@ -21,7 +21,9 @@ I build interactive products and practical tools, from hand-tracked controls to 
 
 <br/>
 
-### The work
+<div align="center"><img src="profile/project-select.svg" width="100%" alt="Animated project selection console" /></div>
+
+### Enter a project
 
 <table>
 <tr>
