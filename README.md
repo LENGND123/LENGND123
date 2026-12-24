@@ -3,7 +3,7 @@
 <img src="profile/horizon.svg" width="100%" alt="Animated sunset landscape introducing Aditya Raj Singh" />
 
 <br/>
-
+  
 **An interactive universe of web apps, AI experiments, and ideas in motion.**
 
 I build interactive products and practical tools, from hand-tracked controls to apps that help people make decisions.
